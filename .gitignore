@@ -1,0 +1,10 @@
+# 别把填好真密钥的副本提交进来
+*.local
+*.local.*
+.env
+.env.*
+settings.local.json
+
+.DS_Store
+node_modules/
+__pycache__/
