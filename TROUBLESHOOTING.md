@@ -25,6 +25,16 @@ Codex 这边还有第四种：`OPENAI_BASE_URL` 改了、`OPENAI_API_KEY` 还留
 
 Claude 的不带，OpenAI 的带。
 
+## 客户端拉不到模型列表 / 下拉框是空的
+
+站上没有 `/v1/models` 这个接口，请求它返回 404。靠自动拉取的客户端在这儿一律拉不到东西。
+
+模型名手填，抄 [MODELS.md](MODELS.md)。
+
+## 模型名写了但报错找不到模型
+
+对着 [MODELS.md](MODELS.md) 核一遍。最常见的两个：`claude-opus-5` 不存在（最高 `claude-opus-4-8`）、`claude-haiku-4-5` 要写成带日期的 `claude-haiku-4-5-20251001`。
+
 ## no available accounts / 无可用账号
 
 这个不是你配错了，是该模型分组当前没有可用上游。等会儿重试，或者换个模型。一直报就找客服（QQ 495063912）。

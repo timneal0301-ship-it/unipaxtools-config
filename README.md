@@ -28,6 +28,7 @@ Claude Code、Codex 和各种客户端接入 [unipaxtools](https://us-proxy.unip
 | [`codex/env.ps1`](codex/env.ps1) | Codex CLI，Windows PowerShell |
 | [`clients/cherry-studio.md`](clients/cherry-studio.md) | Cherry Studio / ChatBox 这类客户端怎么填 |
 | [`examples/`](examples/) | curl 和 Python 的调用示例 |
+| [`MODELS.md`](MODELS.md) | 可用模型名（站上没有 `/v1/models`，只能手填） |
 | [`TROUBLESHOOTING.md`](TROUBLESHOOTING.md) | 报错对照表 |
 
 ## Claude Code
