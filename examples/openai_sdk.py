@@ -12,7 +12,7 @@ client = OpenAI(
 )
 
 resp = client.chat.completions.create(
-    model="gpt-5.6",
+    model="gpt-6.3-astra",
     messages=[{"role": "user", "content": "你好"}],
 )
 print(resp.choices[0].message.content)

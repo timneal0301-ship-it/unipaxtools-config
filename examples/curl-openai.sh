@@ -6,7 +6,7 @@ curl https://us-proxy.unipaxtools.com/v1/chat/completions \
   -H "Content-Type: application/json" \
   -H "Authorization: Bearer 你的API密钥" \
   -d '{
-    "model": "gpt-5.6",
+    "model": "gpt-6.3-astra",
     "messages": [
       {"role": "user", "content": "你好"}
     ]

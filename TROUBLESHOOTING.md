@@ -27,13 +27,11 @@ Claude 的不带，OpenAI 的带。
 
 ## 客户端拉不到模型列表 / 下拉框是空的
 
-站上没有 `/v1/models` 这个接口，请求它返回 404。靠自动拉取的客户端在这儿一律拉不到东西。
-
-模型名手填，抄 [MODELS.md](MODELS.md)。
+先确认填了正确的 API 密钥——`/v1/models` 需要鉴权，并且只返回当前密钥所在分组的模型（Antigravity 分组走 `/antigravity/v1/models`）。有些客户端拉列表的路径拼得不对，或者刚上新的模型还没出现在列表里，直接手填模型名就行，参考 [MODELS.md](MODELS.md)。
 
 ## 模型名写了但报错找不到模型
 
-对着 [MODELS.md](MODELS.md) 核一遍。最常见的两个：`claude-opus-5` 不存在（最高 `claude-opus-4-8`）、`claude-haiku-4-5` 要写成带日期的 `claude-haiku-4-5-20251001`。
+对着 [MODELS.md](MODELS.md) 核一遍。几个容易写错的地方：最新 Claude 5.6 写法是 `claude-opus-5-6` / `claude-sonnet-5-6`；老的 4.5 Haiku 必须带日期后缀（`claude-haiku-4-5-20251001`）；带 `-medium` / `-high` / `-low` 档位后缀的是 Antigravity 分组模型，要配 Antigravity 分组的密钥和 `/antigravity` 地址。
 
 ## no available accounts / 无可用账号
 
