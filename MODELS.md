@@ -146,7 +146,7 @@ grok-imagine-video-1.5
 |---|---|---|
 | `Claude MAX-U1-余额模式` | Claude (Anthropic) | **×1** |
 | `OpenAI-GPT Pro-U1-余额模式` | ChatGPT / Codex (OpenAI) | **×0.5** |
-| `Antigravity-Claude-Ultra-U1-余额模式` | Antigravity 多模型 | **×0.8** |
+| `Antigravity-Claude-Ultra-U1-余额模式` | Antigravity 多模型 | **×0.5** |
 | `Grok-U1-余额模式` | Grok | **×0.5** |
 
 ### 在售订阅套餐（共 9 档）
@@ -157,7 +157,7 @@ grok-imagine-video-1.5
 | Claude | `Claude Max 899档-订阅模式` | ¥899 | — | **×1** | $100 / $700 / $3000 |
 | ChatGPT | `OpenAI-GPT Plus 139档-订阅模式` | ¥139 | ¥369（省 ¥48） | **×0.5** | $10 / $70 / $300 |
 | ChatGPT | `OpenAI-GPT Pro 899档-订阅模式` | ¥899 | — | **×0.5** | $100 / $700 / $3000 |
-| Antigravity | `Antigravity-Claude-Pro 99档-订阅模式` | ¥99 | ¥259（省 ¥38） | **×0.8** | $10 / $70 / $300 |
-| Antigravity | `Antigravity-Claude-Ultra 499档-订阅模式` | ¥499 | — | **×0.8** | $100 / $700 / $3000 |
+| Antigravity | `Antigravity-Claude-Pro 99档-订阅模式` | ¥99 | ¥259（省 ¥38） | **×0.5** | $10 / $70 / $300 |
+| Antigravity | `Antigravity-Claude-Ultra 499档-订阅模式` | ¥499 | — | **×0.5** | $100 / $700 / $3000 |
 
-注：原 1299 档年套餐已停售下架；实际价格与限额以控制台购买页为准。扣费按官方标准价乘以对应倍率计算：Claude `×1`（原价扣减），Antigravity `×0.8`（同额度约多用 25%），ChatGPT 与 Grok `×0.5`（同额度可用量翻倍）。
+注：原 1299 档年套餐已停售下架；实际价格与限额以控制台购买页为准。扣费按官方标准价乘以对应倍率计算：Claude `×1`（原价扣减），Antigravity、ChatGPT 与 Grok 均为 `×0.5`（同额度可用量翻倍）。
