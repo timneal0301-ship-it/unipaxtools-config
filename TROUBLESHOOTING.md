@@ -2,6 +2,12 @@
 
 按报错信息找。找不到的，控制台的[使用记录](https://us-proxy.unipaxtools.com/usage)页能看出请求到底有没有打到中转站——那页是空的，说明请求压根没发过来。
 
+## 403 / 暂不支持 Claude 桌面端（Claude Desktop）
+
+Claude 通道（`/v1/messages`）已限制 Claude 桌面端接入，使用 Claude Desktop 连接时会直接返回 `403`。
+
+平时使用 Claude 通道请改用 Claude Code CLI、VS Code 官方 Claude Code 扩展，或在 CC Switch 中选择 Claude Code 线路。ChatGPT 桌面端和 Antigravity 通道不受影响。
+
 ## 401 / Invalid API key
 
 三个原因，从上往下排查：
@@ -71,7 +77,7 @@ Node 版本太旧。Codex 新版要 Node 22 或更高，去 [nodejs.org](https:/
 
 ## CC Switch 切换后 Claude Code 没反应
 
-CC Switch 支持热切换，一般不用重启。真没反应就在终端重新跑一次 `claude`；桌面客户端要完全退出再开。
+CC Switch 支持热切换，一般不用重启。真没反应就在终端重新跑一次 `claude`；ChatGPT 桌面客户端要完全退出再开（Claude 通道暂不支持 Claude 桌面端）。
 
 ## CC Switch 提示要先启动路由服务
 

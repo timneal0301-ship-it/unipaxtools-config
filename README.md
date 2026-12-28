@@ -46,7 +46,7 @@ export ANTHROPIC_AUTH_TOKEN="你的API密钥"
 
 在 VS Code 里用 Claude Code 插件的话，用 [`claude-code/settings.json`](claude-code/settings.json) 更稳——插件不一定读得到 shell 里的变量。
 
-图形化管理多个服务商可以用 [CC Switch](https://github.com/farion1231/cc-switch)，添加供应商时请求地址填 `https://us-proxy.unipaxtools.com`。
+图形化管理多个服务商可以用 [CC Switch](https://github.com/farion1231/cc-switch)，添加供应商时请求地址填 `https://us-proxy.unipaxtools.com`。Claude 通道暂不支持 Claude 桌面端（Claude Desktop）接入，请使用 Claude Code CLI 或 VS Code 官方扩展。
 
 ## Codex
 
