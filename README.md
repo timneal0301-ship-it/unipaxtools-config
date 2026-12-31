@@ -7,6 +7,7 @@
 - 3 分钟按量算账与一键配置页：[us-proxy.unipaxtools.com/quickstart/?ref=gh](https://us-proxy.unipaxtools.com/quickstart/?ref=gh)
 - 控制台注册与密钥创建：[us-proxy.unipaxtools.com](https://us-proxy.unipaxtools.com)（支持 GitHub / Google 直接登录）
 - 带截图的完整图文教程：[us-proxy.unipaxtools.com/docs](https://us-proxy.unipaxtools.com/docs/)
+- AI 编程工具与多模型对比目录（90 款工具 / 36 篇实测对比，中英双语）：[www.unipaxtools.com/tools/](https://www.unipaxtools.com/tools/)
 - 计费方式：站内汇率 `¥1 = $1` 余额，按量 ¥10 起试；GPT、Antigravity 余额通道当前组倍率为 `×0.5`，Claude 余额通道当前组倍率为 `×1`；单笔满 ¥100 起按结账页实时规则自动加赠；2026-12-31 至 2027-01-06 历史无实付账号首次实付 ¥10–¥29 核验返 $2 一次性余额码、¥30–¥99 返 $5 码（限量 15 张，凭订单联系客服 QQ 495063912 核验，不与满赠叠加）；月套餐登录后在 [充值 / 订阅 → 订阅](https://us-proxy.unipaxtools.com/purchase?tab=subscription) 可选 Claude Pro ¥139 或 Claude Max ¥899（均为 30 天，实际价格、方式与生效状态以结账页为准）
 
 ## 3 分钟跑通第一条请求
